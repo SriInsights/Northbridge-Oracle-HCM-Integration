@@ -15,6 +15,12 @@ My own notes on Oracle Fusion Cloud technical tools, written while building this
 
 Each notes file follows the [notes template](_notes-template.md): what it is, key concepts, a worked example, gotchas, and interview questions I can now answer.
 
+## Class notes (OIC)
+
+| Class | Topic |
+| --- | --- |
+| 1 | [What OIC is, and a first integration](classes/oic-01-intro-first-integration.md) |
+
 ## Lab log
 
 | Date | Topic | What I did | What I learned |
