@@ -20,6 +20,7 @@ Each notes file follows the [notes template](_notes-template.md): what it is, ke
 | Class | Topic |
 | --- | --- |
 | 1 | [What OIC is, and a first integration](classes/oic-01-intro-first-integration.md) |
+| 2 | [REST APIs and testing them in Postman](classes/oic-02-rest-apis-postman.md) |
 
 ## Lab log
 
