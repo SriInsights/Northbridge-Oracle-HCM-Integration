@@ -1,0 +1,22 @@
+# Learning notes
+
+My own notes on Oracle Fusion Cloud technical tools, written while building this project. They are short summaries in my own words, worked examples on synthetic data, and lessons from mistakes. No course material is copied here.
+
+## Topics
+
+| Topic | Notes | Applied in |
+| --- | --- | --- |
+| HCM core data model | `hcm-data-model.md` (week 2) | CNV-02, RPT-03 |
+| HCM Data Loader (HDL) | `hdl.md` (week 2) | CNV-01, CNV-02, INT-02 |
+| OTBI | `otbi.md` (week 3) | RPT-02 |
+| BI Publisher | `bi-publisher.md` (week 4) | RPT-01, RPT-03, RPT-04 |
+| Oracle Integration Cloud | `oic.md` (weeks 5–7) | INT-01, INT-02, INT-03, EXT-01 |
+| Fast Formulas | `fast-formulas.md` | Stretch goal |
+
+Each notes file follows the [notes template](_notes-template.md): what it is, key concepts, a worked example, gotchas, and interview questions I can now answer.
+
+## Lab log
+
+| Date | Topic | What I did | What I learned |
+| --- | --- | --- | --- |
+| 2026-12-07 | Project setup | Wrote charter, RICEW inventory, design templates | How an Oracle project tracks custom objects (RICEW) |

@@ -1,0 +1,31 @@
+# Secrets and connection details: never commit
+.env
+*.env
+*credentials*
+*secret*
+*.pem
+*.key
+*.asc
+*.gpg
+
+# OIC exports can contain connection settings
+*.iar
+*.car
+
+# Raw data: commit only small synthetic samples
+data/raw/
+*.parquet
+*.csv.gz
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Office temp files
+~$*
+
+# OS
+.DS_Store
+Thumbs.db
