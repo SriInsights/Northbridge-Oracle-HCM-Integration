@@ -23,6 +23,7 @@ Each notes file follows the [notes template](_notes-template.md): what it is, ke
 | 2 | [REST APIs and testing them in Postman](classes/oic-02-rest-apis-postman.md) |
 | 3 | [Reading data with REST query parameters](classes/oic-03-rest-query-parameters.md) |
 | 4 | [Calling a Fusion REST API from an OIC integration](classes/oic-04-rest-invoke-in-oic.md) |
+| 5 | [Mapping values, and a first outbound file integration](classes/oic-05-mapping-and-outbound-file.md) |
 
 ## Lab log
 
