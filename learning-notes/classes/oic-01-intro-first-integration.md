@@ -62,15 +62,14 @@ Rebuild the class exercise with Northbridge data and naming. It also becomes the
 
 1. Create a project: **Northbridge HCM Integrations**
 2. Create a REST connection named `NB_REST_TRIGGER` with the **Trigger** role. No URL or security needed yet.
-3. Create an **Application** integration: `NB_LAB01_NEW_HIRE_EMAIL`
-4. Add an **Assign** action with four variables:
-   - `personNumber` = `'NB-E00001'`
+3. Create an **Application** integration: `NB_LAB01_NEW_HIRE_EMAIL`. Configure the trigger as **POST** with a request payload sample of `{"personNumber":"NB-E00001"}`, so there's a field to track runs by (step 6).
+4. Add an **Assign** action with three variables:
    - `fullName` = `'Jordan Lee'`
    - `hireDate` = `'2026-12-14'`
    - `department` = `'Finance'`
-5. Add a **Notification** action: send it to your own email, subject `New hire {personNumber}`, and a body that uses all four parameters
-6. Set `personNumber` as the primary **business identifier**
-7. Activate with **Debug** tracing, run it, and confirm the email arrives
+5. Add a **Notification** action: send it to your own email, subject `New hire {personNumber}`, and a body that uses `personNumber` from the trigger plus the three variables, each passed in as a parameter
+6. Set the trigger's `personNumber` as the primary **business identifier**
+7. Activate with **Debug** tracing, run it with the body `{"personNumber":"NB-E00001"}`, and confirm the email arrives (check spam)
 8. Open the run in monitoring and look at each action's input and output
 9. **Deactivate it.** The training instance is shared and has a cap on active integrations.
 
